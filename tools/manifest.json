@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "tools": [
+    {
+      "file": "pintura.html",
+      "name": "Calculadora de materiales de pintura",
+      "sector": "Pintura y decoración",
+      "description": "Estima litros, envases y coste de pintura según superficie, manos y rendimiento.",
+      "keywords": [
+        "pintores",
+        "pintura",
+        "materiales"
+      ]
+    },
+    {
+      "file": "limpieza.html",
+      "name": "Presupuestos de limpieza",
+      "sector": "Limpieza profesional",
+      "description": "Calcula mano de obra, materiales, desplazamientos y presupuesto orientativo.",
+      "keywords": [
+        "limpieza",
+        "empresas de limpieza",
+        "presupuestos"
+      ]
+    },
+    {
+      "file": "reformas.html",
+      "name": "Calculadora de reformas",
+      "sector": "Reformas y construcción",
+      "description": "Estima costes por superficie, imprevistos, recargos e impuestos configurables.",
+      "keywords": [
+        "reformas",
+        "albañilería",
+        "obras"
+      ]
+    },
+    {
+      "file": "rentabilidad.html",
+      "name": "Rentabilidad por trabajo",
+      "sector": "Autónomos y pequeños negocios",
+      "description": "Compara ingresos y costes para estimar el resultado de cada encargo.",
+      "keywords": [
+        "autónomos",
+        "rentabilidad",
+        "costes"
+      ]
+    },
+    {
+      "file": "facturas.html",
+      "name": "Borrador de factura",
+      "sector": "Autónomos y servicios profesionales",
+      "description": "Prepara un borrador orientativo con base, IVA y retención editables. No sustituye un sistema fiscal certificado.",
+      "keywords": [
+        "facturas",
+        "autónomos",
+        "servicios"
+      ]
+    }
+  ]
+}
